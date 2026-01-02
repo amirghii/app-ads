@@ -1,1 +1,1 @@
-ce repot contient add-ads.txt
+google.com, pub-3760903725007398, DIRECT, f08c47fec0942fa0
